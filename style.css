@@ -171,7 +171,7 @@ img {
 
 .hero {
     min-height: 100vh;
-    background: url("../images/hero.png") center/cover no-repeat;
+    background: url("hero.png") center/cover no-repeat;
     display: flex;
     align-items: center;
     position: relative;
